@@ -90,6 +90,9 @@ Next.js、React、Redux／Context 前端開發；Web 與 App 測試、問題重�
 **BEFORE — QA Specialist · 冠理科技**  
 1.5 年 Test Case 設計、功能測試、缺陷追蹤與開發協作經驗。
 
+**TEACH — 全國技能競賽青少年組網頁技術 · 選手講師 · 新北高工（2024–）**  
+自第 54 屆起指導選手備賽，教材公開於 GitHub，並製作關卡式練習平台。
+
 **PROJECT — 合作開發**  
 ICU 約束／復健工作台（前後端與 REDCap）、COPD 衛教網站、YAYA 國手個人網站、Smart Parking 社區車位管理系統後台、白鼻心大冒險活動官網。
 
