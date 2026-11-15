@@ -26,7 +26,7 @@
 
 ## Hello
 
-我是一名同時具備產品開發與軟體測試經驗的工程師。目前在 **HesTechs** 擔任前端工程師兼測試工程師，也就讀於 **國立臺灣科技大學**，主修不分系學士班並雙主修資訊管理。
+我是一名同時具備產品開發與軟體測試經驗的工程師。目前在 **HesTechs** 擔任前端工程師兼測試工程師，也就讀於 **國立臺灣科技大學資訊管理系**。
 
 > 我在意的不只是「功能能不能跑」，而是資料流是否穩定、邊界情境是否被照顧，以及使用者能不能順利完成任務。
 
@@ -85,7 +85,7 @@
 ## Experience in 30 Seconds
 
 **NOW — Frontend & QA Engineer · HesTechs**  
-Next.js、React、Redux／Context 前端開發；Web 與 App 測試、問題重現與修正驗證；跨部門需求溝通。
+React、Tailwind CSS 前端開發；Web 與 App 測試、問題重現與修正驗證；跨部門需求溝通。
 
 **BEFORE — QA Specialist · 冠理科技**  
 1.5 年 Test Case 設計、功能測試、缺陷追蹤與開發協作經驗。
@@ -102,9 +102,9 @@ ICU 約束／復健工作台（前後端與 REDCap）、COPD 衛教網站、YAYA
 ## Toolbox
 
 ```text
-Frontend     React · Next.js · Vue · Qwik · TypeScript · Tailwind CSS
-Data Flow    Redux · React Context · REST API · JWT
-Backend      Python · FastAPI · PostgreSQL · PHP · Laravel · ASP.NET Core
+Frontend     React · Next.js · Vue · Tailwind CSS
+Data Flow    React Context · REST API · JWT
+Backend      Python · FastAPI · PostgreSQL · PHP · Laravel
 Cloud        Firebase · Cloudflare Workers · Docker · GitHub Actions
 Quality      Test Case Design · Manual & Regression Testing · Bug Tracking
 ```
