@@ -64,7 +64,7 @@
 
 | 案例 | 我的角色 | 狀態 |
 | --- | --- | --- |
-| [**ICU 約束／復健工作台**](https://icurehab.onrender.com/) | 前端、後端與 REDCap 串接；搜尋、登入保護與 PWA | 已上線，需登入 |
+| **臺大醫院雲林分院胸腔內科 ICU 臨床資料填寫系統** | 前端、後端與 REDCap 串接；搜尋、登入保護與 PWA | 已上線，需登入 |
 | [**COPD 衛教網站**](https://copd-education.com/) | 前端介面與衛教內容呈現 | 已上線 |
 | [**YAYA 國手個人網站**](https://yayapage.pages.dev/) | 麵包製作國手葉曄的個人網站：前端開發、互動與大量動畫 | 已上線 |
 | **Smart Parking 社區車位管理系統** | 後台開發：帳號與權限、車位、出租時段與租用申請 | 目前未架設 |
@@ -94,7 +94,7 @@ React、Tailwind CSS 前端開發；Web 與 App 測試、問題重現與修正�
 自第 54 屆起指導選手備賽，教材公開於 GitHub，並製作關卡式練習平台。
 
 **PROJECT — 合作開發**  
-ICU 約束／復健工作台（前後端與 REDCap）、COPD 衛教網站、YAYA 國手個人網站、Smart Parking 社區車位管理系統後台、白鼻心大冒險活動官網。
+臺大醫院雲林分院胸腔內科 ICU 臨床資料填寫系統（前後端與 REDCap）、COPD 衛教網站、YAYA 國手個人網站、Smart Parking 社區車位管理系統後台、白鼻心大冒險活動官網。
 
 **SKILL — 全國技能競賽 · 網頁技術**  
 限時全端實作、Vue.js、Laravel 與前端還原能力。
