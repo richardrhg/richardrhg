@@ -1,19 +1,17 @@
-<img src="./assets/profile-hero.png" width="100%" alt="Frontend engineering and quality assurance visual" />
+<img src="./assets/profile-banner.png" width="100%" alt="周君諺 Richard Chou：前端工程師，第 47 屆國際技能競賽「網頁技術」備取國手；第 53 屆全國技能競賽網頁技術職類銀牌；個人產品 AssetsSentinel、MattLend 已上線" />
 
 <div align="center">
-
-# Chou Chun-Yen · Richard
 
 ### Frontend Engineer × QA Engineer
 
 把介面做出來，也在使用者踩雷前先把問題找出來。
 
 <p>
-  <img src="https://img.shields.io/badge/React-071426?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-071426?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vue.js-071426?style=flat-square&logo=vuedotjs&logoColor=42B883" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Python-071426?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/Quality_Assurance-071426?style=flat-square&logo=checkmarx&logoColor=22D3EE" alt="Quality Assurance" />
+  <img src="https://img.shields.io/badge/React-E9ECE8?style=flat-square&logo=react&logoColor=0B1622" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-E9ECE8?style=flat-square&logo=nextdotjs&logoColor=0B1622" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vue.js-E9ECE8?style=flat-square&logo=vuedotjs&logoColor=0B1622" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Python-E9ECE8?style=flat-square&logo=python&logoColor=0B1622" alt="Python" />
+  <img src="https://img.shields.io/badge/Quality_Assurance-E9ECE8?style=flat-square&logo=checkmarx&logoColor=0B1622" alt="Quality Assurance" />
 </p>
 
 **[📂 完整作品集 → richardrhg.github.io](https://richardrhg.github.io/)**
